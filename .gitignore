@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.venv/
+.venv/
+
+# Heavy generated media & renders (keep brand/characters/ tracked)
+projects/*/01_audio/*.mp3
+projects/*/01_audio/*.wav
+projects/*/02_images/*.jpg
+projects/*/02_images/*.png
+projects/*/03_clips/*.mp4
+projects/*/05_output/*.mp4
+projects/*/05_output/*.wav
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

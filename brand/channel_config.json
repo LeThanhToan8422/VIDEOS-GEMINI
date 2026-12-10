@@ -1,0 +1,26 @@
+{
+  "channel_name": "COLAI Finance",
+  "channel_pronunciation_vi": "Cô Lai Finance",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "crf": 18,
+    "preset": "fast"
+  },
+  "audio": {
+    "tts_provider": "edge-tts",
+    "voice": "vi-VN-NamMinhNeural",
+    "sample_rate": 44100,
+    "default_lead_in_s": 0.15,
+    "default_tail_pause_s": 0.40,
+    "ambient_preset": "subtle_pensive",
+    "ambient_gain": 0.036
+  },
+  "google_flow": {
+    "image_model": "Nano Banana 3 (2K, 16:9, x1, 0 credits)",
+    "video_model": "Veo 3.1 - Lite (Frames to Video, 16:9, 720p, 8s, x1, 10 credits)",
+    "silent_mode": true
+  },
+  "default_character": "brand/characters/minh_host.jpg"
+}

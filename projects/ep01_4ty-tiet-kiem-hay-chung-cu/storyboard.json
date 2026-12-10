@@ -1,0 +1,32 @@
+{
+  "project_slug": "ep01_4ty-tiet-kiem-hay-chung-cu",
+  "title": "Có 4 Tỷ Gửi Tiết Kiệm Hay Mua Chung Cư Cho Thuê?",
+  "part": "Full Video",
+  "ambient_preset": "subtle_pensive",
+  "ambient_gain": 0.036,
+  "chapters": [
+    {
+      "scene_id": "scene_01",
+      "label": "Mở đầu"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "section": "Phần 1: Mở đầu",
+      "mode": "veo",
+      "uses_host": false,
+      "narration": "Lời dẫn tiếng Việt chính xác cho phân cảnh này.",
+      "tts_override": null,
+      "lead_in_s": 0.45,
+      "tail_pause_s": 0.35,
+      "veo_window": [
+        0.0,
+        0.98
+      ],
+      "camera": "zoom_in",
+      "image_prompt": "Mô tả chi tiết bối cảnh, nhân vật, đạo cụ và chữ tiếng Việt vẽ trong tranh (nếu có).",
+      "veo_prompt": "Mô tả chuyển động toàn thân, biểu cảm khuôn mặt và chuyển động môi trường cho Veo 3.1 Lite."
+    }
+  ]
+}
