@@ -1,7 +1,7 @@
 {
   "project_slug": "epXX_ten-du-an",
   "title": "TIÊU ĐỀ VIDEO",
-  "part": "Full Video / Phần 1",
+  "part": "Full Video",
   "ambient_preset": "subtle_pensive",
   "ambient_gain": 0.036,
   "chapters": [
@@ -14,16 +14,17 @@
     {
       "id": "scene_01",
       "section": "Phần 1: Mở đầu",
+      "shot_type": "host_studio",
       "mode": "veo",
-      "uses_host": false,
+      "uses_host": true,
       "narration": "Lời dẫn tiếng Việt chính xác cho phân cảnh này.",
       "tts_override": null,
       "lead_in_s": 0.45,
       "tail_pause_s": 0.35,
       "veo_window": [0.0, 0.98],
       "camera": "zoom_in",
-      "image_prompt": "Mô tả chi tiết bối cảnh, nhân vật, đạo cụ và chữ tiếng Việt vẽ trong tranh (nếu có).",
-      "veo_prompt": "Mô tả chuyển động toàn thân, biểu cảm khuôn mặt và chuyển động môi trường cho Veo 3.1 Lite."
+      "image_prompt": "Medium waist-up shot of the presenter gesturing toward a floating dark glassmorphic UI card on the left reading 'CÓ 4 TỶ: GỬI NGÂN HÀNG vs MUA CHUNG CƯ?'.",
+      "veo_prompt": "The host smiles warmly, makes natural open-palm presenting gestures toward the floating glassmorphic card while nodding subtly as camera performs a slow smooth dolly push-in."
     }
   ]
 }

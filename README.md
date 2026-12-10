@@ -1,6 +1,6 @@
 # COLAI Finance — Video Production Studio
 
-Bộ mã nguồn quy trình sản xuất video phân tích tài chính phong cách **2D Ligne Claire Editorial Comic** kết hợp **Nano Banana 3 (0 tín dụng)** + **Veo 3.1 Lite (10 tín dụng/clip trên Google Flow)** + **Giọng đọc tiếng Việt miễn phí (`vi-VN-NamMinhNeural`)**.
+Bộ mã nguồn quy trình sản xuất video phân tích tài chính phong cách **MC Người Thật Studio Tối + Đồ Họa Kính Mờ (Photorealistic Dark-Studio + Glassmorphic UI)** kết hợp **Nano Banana 3 (0 tín dụng)** + **Veo 3.1 Lite (10 tín dụng/clip trên Google Flow)** + **Giọng đọc tiếng Việt miễn phí (`vi-VN-NamMinhNeural`)**.
 
 ## Cấu trúc thư mục (Sạch sẽ, dễ quản lý kể cả khi có hàng chục dự án)
 
@@ -14,7 +14,9 @@ VIDEOS_GEMINI/
 │   ├── style_bible.md             # Quy chuẩn nét vẽ, bảng màu, nhân vật
 │   ├── style_prompts.json         # Tiền tố/hậu tố khóa phong cách ảnh & chuyển động Veo
 │   └── characters/
-│       └── minh_host.jpg          # Ảnh gốc khóa ngoại hình Host Minh (COLAI Finance)
+│       ├── host_realistic_prompt.txt  # Prompt tạo ảnh gốc MC người thật (Nano Banana 3 – 0 tín dụng)
+│       ├── host_realistic.jpg         # Ảnh gốc khóa ngoại hình MC người thật (tạo trước khi làm tập đầu)
+│       └── minh_host.jpg              # (Dự phòng) Nhân vật 2D Ligne Claire cũ
 ├── engine/                        # Bộ công cụ lõi (không cần sửa khi làm tập mới)
 │   ├── init_project.py            # 1. Khởi tạo thư mục tập mới
 │   ├── tts_engine.py              # 2. Tạo giọng đọc NamMinh miễn phí (có cache + tự retry)

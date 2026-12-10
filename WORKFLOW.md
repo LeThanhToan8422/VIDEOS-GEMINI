@@ -13,9 +13,13 @@ Khi người dùng gửi một kịch bản video mới vào workspace `d:\Proje
 
 ## Bước 2: Chia phân cảnh (`storyboard.json`) theo công thức Hybrid tiết kiệm tín dụng
 * Mỗi phân cảnh dài khoảng **5–9 giây** (1–3 câu lời dẫn tự nhiên).
-* Áp dụng chiến lược **Hybrid** (tối ưu hạn mức 1.000 tín dụng/tháng của Google AI Pro):
-  * **`"mode": "veo"` (~35–45% số cảnh, 10 tín dụng/clip):** Dùng cho đoạn **Mở đầu (Hook)**, **tất cả các cảnh có Host Minh**, và **các cảnh ẩn dụ thị giác đinh** cần cử động toàn thân / dòng tiền chảy / hành động nhân vật.
-  * **`"mode": "ken_burns"` (~55–65% số cảnh, 0 tín dụng):** Dùng cho **bảng số liệu, biểu đồ, cảnh phong cảnh, thẻ tiêu đề**, kết hợp các preset camera mượt trong `render_engine.py`:
+* Áp dụng chiến lược **Hybrid** cho phong cách **MC người thật studio tối + đồ họa kính mờ** (tối ưu hạn mức 1.000 tín dụng/tháng của Google AI Pro):
+  * Phân loại `shot_type` cho từng cảnh:
+    * `"host_studio"`: MC người thật mặc vest xanh navy trong studio tối đèn ấm (kèm thẻ kính mờ nổi bên cạnh).
+    * `"broll_realistic"`: Cảnh quay điện ảnh đời thực tại Việt Nam (chung cư TP.HCM, ngân hàng, gia đình, văn phòng…).
+    * `"glass_infographic"`: Bảng số liệu / biểu đồ so sánh dạng kính mờ (glassmorphic) trên nền studio tối bokeh.
+  * **`"mode": "veo"` (~35–45% số cảnh, 10 tín dụng/clip):** Bắt buộc cho **toàn bộ cảnh có MC người thật (`host_studio`)** và các cảnh **B-roll đinh** cần chuyển động sống động.
+  * **`"mode": "ken_burns"` (~55–65% số cảnh, 0 tín dụng):** Dùng cho **bảng kính mờ (`glass_infographic`), B-roll phong cảnh/tĩnh vật**, kết hợp các preset camera mượt trong `render_engine.py`:
     * `zoom_in`, `zoom_out`, `pan_lr`, `pan_rl`
     * `passbook_sweep` (lia từ đồ vật chính sang tiêu đề)
     * `skyline_glide` (lia từ toàn cảnh thành phố xuống tiền cảnh)
@@ -39,8 +43,8 @@ Khi người dùng gửi một kịch bản video mới vào workspace `d:\Proje
 
 ## Bước 5: Tạo ảnh & clip Veo trên Google Flow (Chrome Remote Debugging)
 1. Đảm bảo Chrome đang mở và đã bật `chrome://inspect/#remote-debugging`.
-2. Vào `https://flow.google.com`, tạo **Dự án mới** trùng tên `<slug>`, chỉ cần người dùng kéo thả `brand/characters/minh_host.jpg` vào thư viện dự án (1 lần duy nhất cho cả tập!).
-3. **Tạo toàn bộ ảnh tĩnh 2K (`02_images/`):** Chọn **Hình ảnh → Nano Banana 3 → 16:9 → x1 (0 tín dụng — MIỄN PHÍ)**, gắn `minh_host.jpg` làm ảnh tham chiếu phong cách/nhân vật, chạy lần lượt các prompt trong `04_prompts/image_prompts.md` và tải về.
+2. Vào `https://flow.google.com`, tạo **Dự án mới** trùng tên `<slug>`, kéo thả ảnh gốc nhân vật `brand/characters/host_realistic.jpg` vào thư viện dự án *(nếu chưa có ảnh này, tạo 1 lần duy nhất bằng Nano Banana 3 miễn phí từ prompt trong `brand/characters/host_realistic_prompt.txt`)*.
+3. **Tạo toàn bộ ảnh tĩnh 2K (`02_images/`):** Chọn **Hình ảnh → Nano Banana 3 → 16:9 → x1 (0 tín dụng — MIỄN PHÍ)**, gắn `host_realistic.jpg` cho các cảnh `uses_host: true`, chạy lần lượt các prompt trong `04_prompts/image_prompts.md` và tải về.
 4. **Tạo clip chuyển động toàn thân (`03_clips/`):** Chọn **Video → Khung hình → 16:9 → Veo 3.1 - Lite → x1 (10 tín dụng/clip)**, bật **Trả về video không có âm thanh**, chọn trực tiếp các ảnh vừa tạo trong thư viện Flow làm khung hình bắt đầu, chạy các cảnh có `"mode": "veo"`, rồi tải từng MP4 theo thứ tự tăng dần.
 5. Nhập tự động tệp đã tải về vào dự án:
    ```powershell
