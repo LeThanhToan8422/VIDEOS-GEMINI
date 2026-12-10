@@ -23,6 +23,9 @@
       "tail_pause_s": 0.35,
       "veo_window": [0.0, 0.98],
       "camera": "zoom_in",
+      "transition": "crossfade",
+      "banner": "PHẦN 1 · TIÊU ĐỀ PHẦN (chỉ cần ở cảnh đầu mỗi Phần)",
+      "callout": "CON SỐ QUAN TRỌNG (tuỳ chọn, khi đọc số liệu)",
       "image_prompt": "Medium waist-up shot of the presenter gesturing toward a floating dark glassmorphic UI card on the left reading 'CÓ 4 TỶ: GỬI NGÂN HÀNG vs MUA CHUNG CƯ?'.",
       "veo_prompt": "The host smiles warmly, makes natural open-palm presenting gestures toward the floating glassmorphic card while nodding subtly as camera performs a slow smooth dolly push-in."
     }

@@ -1,32 +1,306 @@
 {
   "project_slug": "ep01_4ty-tiet-kiem-hay-chung-cu",
   "title": "Có 4 Tỷ Gửi Tiết Kiệm Hay Mua Chung Cư Cho Thuê?",
-  "part": "Full Video",
+  "part": "Full Video (Phần 1 -> Phần 8)",
   "ambient_preset": "subtle_pensive",
   "ambient_gain": 0.036,
   "chapters": [
-    {
-      "scene_id": "scene_01",
-      "label": "Mở đầu"
-    }
+    { "scene_id": "scene_01", "label": "Mở đầu: Bài toán 4 tỷ đồng" },
+    { "scene_id": "scene_12", "label": "Lựa chọn 1: Gửi 4 tỷ vào ngân hàng" },
+    { "scene_id": "scene_19", "label": "Lựa chọn 2: Mua chung cư 4 tỷ cho thuê" },
+    { "scene_id": "scene_26", "label": "Đặt hai lựa chọn lên bàn cân" },
+    { "scene_id": "scene_30", "label": "Sau 5 năm, ai sẽ có nhiều tiền hơn?" },
+    { "scene_id": "scene_36", "label": "Những rủi ro nhà đầu tư thường bỏ qua" },
+    { "scene_id": "scene_40", "label": "Vậy 4 tỷ nên gửi ngân hàng hay mua chung cư?" },
+    { "scene_id": "scene_44", "label": "Kết video & Thông điệp" }
   ],
   "scenes": [
     {
-      "id": "scene_01",
-      "section": "Phần 1: Mở đầu",
-      "mode": "veo",
-      "uses_host": false,
-      "narration": "Lời dẫn tiếng Việt chính xác cho phân cảnh này.",
-      "tts_override": null,
-      "lead_in_s": 0.45,
-      "tail_pause_s": 0.35,
-      "veo_window": [
-        0.0,
-        0.98
-      ],
-      "camera": "zoom_in",
-      "image_prompt": "Mô tả chi tiết bối cảnh, nhân vật, đạo cụ và chữ tiếng Việt vẽ trong tranh (nếu có).",
-      "veo_prompt": "Mô tả chuyển động toàn thân, biểu cảm khuôn mặt và chuyển động môi trường cho Veo 3.1 Lite."
+      "id": "scene_01", "part_id": "part_01", "section": "Phần 1: Mở đầu", "shot_type": "host_studio", "mode": "veo", "uses_host": true,
+      "narration": "Hãy thử tưởng tượng, sau nhiều năm làm việc, tích lũy và tiết kiệm, cuối cùng bạn đã có trong tay 4 tỷ đồng.",
+      "lead_in_s": 0.45, "tail_pause_s": 0.35, "veo_window": [0.0, 0.96], "camera": "zoom_in",
+      "image_prompt": "Studio host with COLAI 's Finance 4 TỶ ĐỒNG glassmorphic card.", "veo_prompt": "Host welcomes viewer."
+    },
+    {
+      "id": "scene_02", "part_id": "part_01", "section": "Phần 1: Mở đầu", "shot_type": "broll_realistic", "mode": "veo", "uses_host": false,
+      "narration": "Đây không phải một khoản tiền nhỏ. Với nhiều người, 4 tỷ đồng là thành quả của hàng chục năm lao động, là số tiền có thể thay đổi đáng kể cuộc sống của cả gia đình.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.38, "veo_window": [0.0, 0.98], "camera": "zoom_in",
+      "image_prompt": "Man at warm desk viewing 4.000.000.000 VNĐ laptop beside family photo.", "veo_prompt": "Man smiles warmly at desk."
+    },
+    {
+      "id": "scene_03", "part_id": "part_01", "section": "Phần 1: Mở đầu", "shot_type": "host_studio", "mode": "veo", "uses_host": true,
+      "narration": "Nhưng khi đã có số tiền này, một câu hỏi rất lớn xuất hiện.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "veo_window": [0.0, 0.72], "camera": "zoom_in",
+      "image_prompt": "Host with CÓ 4 TỶ: GỬI NGÂN HÀNG vs MUA CHUNG CƯ card.", "veo_prompt": "Host weighs options."
+    },
+    {
+      "id": "scene_04", "part_id": "part_01", "section": "Phần 1: Mở đầu", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Bạn nên mang toàn bộ 4 tỷ đồng gửi tiết kiệm ngân hàng, mỗi tháng nhận về một khoản lãi tương đối ổn định?",
+      "lead_in_s": 0.15, "tail_pause_s": 0.38, "camera": "zoom_in",
+      "image_prompt": "Glassmorphic card LỰA CHỌN 1: GỬI TIẾT KIỆM."
+    },
+    {
+      "id": "scene_05", "part_id": "part_01", "section": "Phần 1: Mở đầu", "shot_type": "broll_realistic", "mode": "veo", "uses_host": false,
+      "narration": "Hay sử dụng số tiền đó để mua một căn hộ chung cư, sau đó cho thuê, vừa có tiền thuê hằng tháng, vừa kỳ vọng bất động sản tăng giá theo thời gian?",
+      "lead_in_s": 0.15, "tail_pause_s": 0.42, "veo_window": [0.0, 0.98], "camera": "skyline_glide",
+      "image_prompt": "HCMC sunset balcony overlooking apartments and Saigon river.", "veo_prompt": "Smooth forward balcony glide."
+    },
+    {
+      "id": "scene_06", "part_id": "part_01", "section": "Phần 1: Mở đầu", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Thoạt nhìn, mua chung cư dường như có nhiều lợi thế hơn. Bởi sau 5 năm hay 10 năm, bạn vẫn sở hữu một căn nhà. Trong khi đó, nếu gửi tiết kiệm, bạn chỉ có tiền gốc và tiền lãi.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "camera": "infographic_2col",
+      "image_prompt": "Glassmorphic comparison board 5 - 10 NĂM: SỞ HỮU NHÀ vs CHỈ CÓ GỐC + LÃI."
+    },
+    {
+      "id": "scene_07", "part_id": "part_01", "section": "Phần 1: Mở đầu", "shot_type": "host_studio", "mode": "veo", "uses_host": true,
+      "narration": "Nhưng liệu suy nghĩ đó có thực sự đúng?",
+      "lead_in_s": 0.12, "tail_pause_s": 0.48, "veo_window": [0.0, 0.72], "camera": "zoom_in",
+      "image_prompt": "Host posing LIỆU CÓ THỰC SỰ ĐÚNG?.", "veo_prompt": "Host gestures thoughtfully."
+    },
+    {
+      "id": "scene_08", "part_id": "part_01", "section": "Phần 1: Mở đầu", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Nếu một căn hộ trị giá 4 tỷ đồng chỉ mang về 10 đến 13 triệu đồng tiền thuê mỗi tháng, trong khi gửi ngân hàng có thể tạo ra một khoản thu nhập tương đương hoặc cao hơn, thì lựa chọn nào mới thực sự hiệu quả?",
+      "lead_in_s": 0.15, "tail_pause_s": 0.40, "camera": "infographic_2col",
+      "image_prompt": "Cashflow comparison panel 10-13 triệu vs 20 triệu."
+    },
+    {
+      "id": "scene_09", "part_id": "part_01", "section": "Phần 1: Mở đầu", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Và quan trọng hơn, chúng ta cần tính đến những chi phí nào mà người mua nhà thường bỏ quên?",
+      "lead_in_s": 0.15, "tail_pause_s": 0.42, "camera": "zoom_in",
+      "image_prompt": "Hidden rental costs 2x2 grid."
+    },
+    {
+      "id": "scene_10", "part_id": "part_01", "section": "Phần 1: Mở đầu", "shot_type": "host_studio", "mode": "veo", "uses_host": true,
+      "narration": "Trong video hôm nay, COLAI 's Finance sẽ đặt hai lựa chọn này lên bàn cân, phân tích bằng những con số cụ thể và mô phỏng kết quả sau 5 năm.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.42, "veo_window": [0.0, 0.98], "camera": "zoom_in",
+      "image_prompt": "Host with COLAI 's Finance MÔ PHỎNG SAU 5 NĂM balance scale card.", "veo_prompt": "Host presents balance scale card."
+    },
+    {
+      "id": "scene_11", "part_id": "part_01", "section": "Phần 1: Mở đầu", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Để tìm ra câu trả lời: Có 4 tỷ đồng, gửi tiết kiệm hay mua chung cư cho thuê mới là quyết định tài chính khôn ngoan hơn?",
+      "lead_in_s": 0.15, "tail_pause_s": 0.65, "camera": "zoom_in",
+      "image_prompt": "Title card CÓ 4 TỶ ĐỒNG GỬI TIẾT KIỆM HAY MUA CHUNG CƯ?."
+    },
+
+    {
+      "id": "scene_12", "part_id": "part_02", "section": "Phần 2: Gửi 4 tỷ vào ngân hàng", "shot_type": "host_studio", "mode": "veo", "uses_host": true,
+      "narration": "Trước tiên, hãy bắt đầu với phương án đơn giản nhất: gửi tiết kiệm ngân hàng. Giả sử bạn có 4 tỷ đồng và quyết định gửi toàn bộ số tiền này vào ngân hàng với mức lãi suất giả định là 6% một năm. Đây là mức lãi suất dùng để mô phỏng, không phải cam kết rằng ngân hàng sẽ duy trì mức lãi này trong suốt 5 năm.",
+      "lead_in_s": 0.25, "tail_pause_s": 0.40, "veo_window": [0.0, 0.98], "camera": "zoom_in",
+      "image_prompt": "Medium waist-up shot of the presenter positioned slightly right-of-center in the clean dark acoustic-wood studio, calm professional smile gesturing toward a floating dark translucent glassmorphic card on his left reading top label 'PHẦN 1 · LỰA CHỌN THỨ NHẤT', bold gold headline 'GỬI TIẾT KIỆM 4 TỶ', and clean badge 'LÃI SUẤT GIẢ ĐỊNH: 6% / NĂM' with a refined bank passbook icon. Clean dark studio wall on right.",
+      "veo_prompt": "The Vietnamese studio host smiles calmly and makes steady explanatory hand gestures toward the floating 'GỬI TIẾT KIỆM 4 TỶ · 6% / NĂM' glassmorphic card, natural head nods and blinking, smooth subtle dolly push-in."
+    },
+    {
+      "id": "scene_13", "part_id": "part_02", "section": "Phần 2: Gửi 4 tỷ vào ngân hàng", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Vậy mỗi năm bạn nhận được bao nhiêu tiền? Phép tính rất đơn giản. 4 tỷ đồng nhân với 6%, tương đương 240 triệu đồng tiền lãi mỗi năm. Chia đều cho 12 tháng, bạn có khoảng 20 triệu đồng tiền lãi mỗi tháng.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.40, "camera": "zoom_in",
+      "image_prompt": "Centered sleek dark translucent glassmorphic calculation card over softly blurred dark banking studio bokeh. Top subtle label 'PHÉP TÍNH TIỀN LÃI ĐỊNH KỲ'. Center large bold gold equation: '4 TỶ × 6% = 240 TRIỆU / NĂM'. Below it, a clean glowing gold divider arrow pointing to a highlighted bottom pill: '≈ 20 TRIỆU ĐỒNG / THÁNG' with a minimal gold calendar and coin icon."
+    },
+    {
+      "id": "scene_14", "part_id": "part_02", "section": "Phần 2: Gửi 4 tỷ vào ngân hàng", "shot_type": "broll_realistic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Hãy thử hình dung. Bạn không cần tìm người thuê nhà, không phải sửa chữa căn hộ, không phải xử lý những vấn đề phát sinh với khách thuê. Khoản tiền của bạn vẫn nằm trong ngân hàng và tạo ra thu nhập theo mức lãi suất đã thỏa thuận trong kỳ hạn gửi. Đây chính là ưu điểm lớn nhất của tiền gửi tiết kiệm: tính đơn giản, khả năng dự đoán và mức độ thuận tiện.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "camera": "pan_lr",
+      "image_prompt": "Cinematic warm morning medium shot of a relaxed 35-year-old Vietnamese man in a crisp casual linen shirt enjoying a quiet cup of coffee by a sunlit modern apartment window, calmly checking a clean smartphone notification showing monthly savings interest credited, peaceful stress-free atmosphere, warm golden sunlight, shallow depth of field."
+    },
+    {
+      "id": "scene_15", "part_id": "part_02", "section": "Phần 2: Gửi 4 tỷ vào ngân hàng", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Nhưng câu chuyện chưa dừng lại ở đó. Nếu bạn không rút tiền lãi ra tiêu dùng mà tiếp tục tái đầu tư, sức mạnh của lãi kép sẽ bắt đầu phát huy tác dụng. Giả sử lãi suất 6% được duy trì ổn định và toàn bộ tiền lãi được nhập vào vốn sau mỗi năm. Sau năm thứ nhất, 4 tỷ đồng trở thành 4 tỷ 240 triệu đồng. Sau năm thứ hai, số tiền tăng lên khoảng 4 tỷ 494 triệu đồng. Sau năm thứ ba, khoảng 4 tỷ 764 triệu đồng. Sau năm thứ tư, khoảng 5 tỷ 050 triệu đồng. Và sau năm thứ năm, tổng số tiền đạt khoảng 5 tỷ 353 triệu đồng.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "camera": "pan_lr",
+      "image_prompt": "Wide sleek dark translucent glassmorphic bar chart card over blurred dark finance studio bokeh. Top bold gold title: 'SỨC MẠNH LÃI KÉP 6% / NĂM (VỐN 4 TỶ)'. Six ascending glowing amber-gold 3D vertical bars cleanly labeled left to right: 'BAN ĐẦU: 4,000 TỶ', 'NĂM 1: 4,240 TỶ', 'NĂM 2: 4,494 TỶ', 'NĂM 3: 4,764 TỶ', 'NĂM 4: 5,050 TỶ', 'NĂM 5: 5,353 TỶ' with a smooth glowing upward curve above the bars."
+    },
+    {
+      "id": "scene_16", "part_id": "part_02", "section": "Phần 2: Gửi 4 tỷ vào ngân hàng", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Hơn 1,35 tỷ đồng tiền lãi sau 5 năm là một con số đáng kể.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "camera": "zoom_in",
+      "image_prompt": "Centered sleek dark translucent glassmorphic highlight card over warm amber studio bokeh. Crisp top label 'TỔNG LÃI KÉP SAU 5 NĂM (6%/NĂM)'. Massive glowing gold centerpiece figure '+1,353 TỶ ĐỒNG' above a neat summary line '4,000 TỶ  →  5,353 TỶ ĐỒNG' with refined stacked gold coins on the side."
+    },
+    {
+      "id": "scene_17", "part_id": "part_02", "section": "Phần 2: Gửi 4 tỷ vào ngân hàng", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Tuy nhiên, có một vấn đề mà chúng ta không thể bỏ qua. Lãi suất tiết kiệm không cố định mãi mãi. Khi khoản tiền gửi đáo hạn, bạn phải gửi lại theo mức lãi suất mới tại thời điểm đó. Nếu lãi suất thị trường giảm, lợi nhuận trong những năm tiếp theo cũng sẽ giảm. Ngoài ra, còn có yếu tố lạm phát. Nếu giá cả hàng hóa, dịch vụ và chi phí sinh hoạt tăng lên theo thời gian, thì hơn 5 tỷ đồng sau 5 năm không còn có sức mua giống như hơn 5 tỷ đồng ở hiện tại. Nói cách khác, tiền gửi tiết kiệm có thể giúp bạn bảo toàn và gia tăng số tiền danh nghĩa, nhưng chưa chắc bảo toàn hoàn toàn sức mua của tài sản.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "camera": "infographic_2col",
+      "image_prompt": "Wide sleek dark translucent glassmorphic warning card split into two columns by a subtle gold divider. Top header '2 ĐIỂM CẦN LƯU Ý KHI GỬI TIẾT KIỆM'. Left column: clean downward interest-rate icon, bold gold label 'LÃI SUẤT KHÔNG CỐ ĐỊNH' and crisp white subtext 'Thay đổi mỗi kỳ đáo hạn'. Right column: clean inflation shopping-basket icon, bold gold label 'LẠM PHÁT & SỨC MUA' and crisp white subtext '5 tỷ sau 5 năm ≠ 5 tỷ hiện tại'."
+    },
+    {
+      "id": "scene_18", "part_id": "part_02", "section": "Phần 2: Gửi 4 tỷ vào ngân hàng", "shot_type": "host_studio", "mode": "veo", "uses_host": true,
+      "narration": "Vậy còn phương án mua chung cư cho thuê thì sao? Liệu một căn hộ có thể tạo ra thu nhập tốt hơn, đồng thời giúp tài sản tăng giá? Hãy cùng phân tích.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.55, "veo_window": [0.0, 0.96], "camera": "zoom_in",
+      "image_prompt": "Medium waist-up shot of the presenter positioned slightly right-of-center in the clean dark acoustic-wood studio, curious engaged expression gesturing openly toward a floating dark translucent glassmorphic card on his left reading top badge 'PHẦN 2 · LỰA CHỌN THỨ HAI', bold gold headline 'MUA CHUNG CƯ 4 TỶ CHO THUÊ', with a sleek illuminated modern apartment tower icon. Clean dark studio wall on right.",
+      "veo_prompt": "The Vietnamese studio host raises an inquiring hand smoothly toward the floating 'MUA CHUNG CƯ 4 TỶ CHO THUÊ' glassmorphic card with a warm analytical expression, subtle nod and smooth slow dolly push-in."
+    },
+
+    {
+      "id": "scene_19", "part_id": "part_03", "section": "Phần 3: Mua chung cư 4 tỷ cho thuê", "shot_type": "broll_realistic", "mode": "veo", "uses_host": false,
+      "narration": "Bây giờ, hãy tưởng tượng bạn không gửi 4 tỷ đồng vào ngân hàng. Thay vào đó, bạn dùng số tiền này để mua một căn hộ chung cư với mục đích cho thuê. Bạn kỳ vọng rằng mỗi tháng sẽ có người thuê nhà, tiền thuê sẽ trở thành một nguồn thu nhập thụ động, còn giá trị căn hộ có thể tăng theo thời gian. Đây là suy nghĩ rất phổ biến của những người muốn đầu tư bất động sản.",
+      "lead_in_s": 0.20, "tail_pause_s": 0.40, "veo_window": [0.0, 0.98], "camera": "zoom_in",
+      "image_prompt": "Cinematic photorealistic wide interior shot of a modern luxury Vietnamese apartment living room in Ho Chi Minh City at golden afternoon light, floor-to-ceiling glass balcony overlooking city skyline, warm minimalist wood furniture, a smiling young Vietnamese tenant couple standing near the sunlit window admiring their new rented apartment.",
+      "veo_prompt": "Smooth slow cinematic dolly glide across the sunlit modern apartment living room as the young Vietnamese couple smiles and looks out toward the Ho Chi Minh City skyline, soft curtains swaying gently in the warm breeze."
+    },
+    {
+      "id": "scene_20", "part_id": "part_03", "section": "Phần 3: Mua chung cư 4 tỷ cho thuê", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Nhưng trước khi quyết định, chúng ta cần trả lời một câu hỏi quan trọng: Một căn hộ trị giá 4 tỷ đồng thực sự tạo ra bao nhiêu tiền thuê? Hãy lấy một ví dụ giả định. Bạn mua một căn hộ có tổng giá vốn là 4 tỷ đồng và cho thuê với giá 11 triệu đồng mỗi tháng. Một năm, khoản thu nhập cho thuê đạt: 11 triệu nhân với 12 tháng, bằng 132 triệu đồng. Chia 132 triệu cho giá trị căn hộ 4 tỷ đồng, chúng ta có tỷ suất cho thuê khoảng 3,3% mỗi năm. Con số này không phải được lựa chọn ngẫu nhiên. Theo dữ liệu thị trường được REFI công bố cho quý II năm 2026, tỷ suất cho thuê căn hộ tại TP.HCM được ghi nhận khoảng 3,3% trên giá trị bất động sản. Đây là tỷ suất gộp, chưa trừ các khoản chi phí.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "camera": "infographic_2col",
+      "image_prompt": "Wide sleek dark translucent glassmorphic data card over blurred HCMC skyline bokeh. Top badge 'DOANH THU CHO THUÊ THỰC TẾ (CĂN HỘ 4 TỶ)'. Left side: clean apartment icon, crisp white equations '11 TRIỆU × 12 THÁNG' = bold gold '132 TRIỆU / NĂM'. Right side: glowing gold circular KPI ring displaying '3,3% / NĂM' with clean subtitle 'TỶ SUẤT GỘP TP.HCM (REFI Q2/2026)' and small note 'Chưa trừ chi phí'."
+    },
+    {
+      "id": "scene_21", "part_id": "part_03", "section": "Phần 3: Mua chung cư 4 tỷ cho thuê", "shot_type": "host_studio", "mode": "veo", "uses_host": true,
+      "narration": "Vậy 3,3% có nghĩa là gì? Có nghĩa là với 4 tỷ đồng đầu tư vào căn hộ, bạn thu về khoảng 132 triệu đồng tiền thuê mỗi năm, trước khi trừ chi phí. Nghe có vẻ không quá tệ. Nhưng vấn đề là 132 triệu đồng này chưa phải số tiền bạn thực sự bỏ túi. Bạn cần tính đến ít nhất bốn khoản chi phí.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.40, "veo_window": [0.0, 0.98], "camera": "zoom_in",
+      "image_prompt": "Medium waist-up shot of the presenter positioned slightly right-of-center in the clean dark acoustic-wood studio, serious analytical expression raising one hand slightly toward a floating dark translucent glassmorphic card on his left reading bold gold headline '132 TRIỆU ≠ TIỀN BỎ TÚI' and crisp white subtitle 'CẦN TRỪ ÍT NHẤT 4 KHOẢN CHI PHÍ'. Clean dark studio wall on right.",
+      "veo_prompt": "The Vietnamese studio host nods seriously and gestures clearly with one hand toward the floating '132 TRIỆU ≠ TIỀN BỎ TÚI' glassmorphic card, calm confident presence, smooth slow dolly push-in."
+    },
+    {
+      "id": "scene_22", "part_id": "part_03", "section": "Phần 3: Mua chung cư 4 tỷ cho thuê", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Thứ nhất: thời gian căn hộ không có người thuê. Không phải lúc nào căn hộ cũng có khách thuê liên tục. Có thể khách cũ trả nhà, bạn mất một hoặc hai tháng để tìm người mới. Trong thời gian đó, căn hộ vẫn tồn tại những chi phí nhưng không tạo ra doanh thu. Thứ hai: chi phí sửa chữa và bảo trì. Máy lạnh hỏng, thiết bị vệ sinh cần thay thế, đồ nội thất xuống cấp hoặc căn hộ cần sơn sửa sau khi khách chuyển đi. Đây đều là những khoản chi phí mà chủ nhà phải tính đến.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.40, "camera": "infographic_2col",
+      "image_prompt": "Wide sleek dark translucent glassmorphic card over blurred evening apartment interior bokeh, split cleanly into 2 columns. Left column: gold key-and-clock icon, bold gold title '01. TRỐNG PHÒNG', crisp white bullets 'Mất 1–2 tháng tìm khách mới · Không có doanh thu'. Right column: gold wrench-and-gear icon, bold gold title '02. SỬA CHỮA & BẢO TRÌ', crisp white bullets 'Máy lạnh, nội thất, sơn sửa sau khi trả nhà'."
+    },
+    {
+      "id": "scene_23", "part_id": "part_03", "section": "Phần 3: Mua chung cư 4 tỷ cho thuê", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Thứ ba: phí quản lý và các chi phí liên quan. Một số khoản phí quản lý, bảo trì, môi giới tìm khách thuê hoặc các chi phí vận hành có thể làm giảm đáng kể lợi nhuận. Thứ tư: thuế và nghĩa vụ tài chính. Thu nhập từ cho thuê tài sản có thể phát sinh nghĩa vụ thuế tùy quy định và ngưỡng áp dụng tại thời điểm phát sinh doanh thu. Vì vậy, nếu chỉ nhìn vào số tiền thuê mỗi tháng rồi cho rằng đó là lợi nhuận thực tế, bạn có thể đang đánh giá quá cao hiệu quả đầu tư.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.40, "camera": "infographic_2col",
+      "image_prompt": "Wide sleek dark translucent glassmorphic card over blurred dark financial desk bokeh, split cleanly into 2 columns. Left column: gold building-checklist icon, bold gold title '03. PHÍ QUẢN LÝ & MÔI GIỚI', crisp white text 'Phí vận hành, bảo trì & hoa hồng tìm khách'. Right column: gold tax-document icon, bold gold title '04. THUẾ & NGHĨA VỤ TÀI CHÍNH', crisp white text 'Thuế cho thuê tài sản theo doanh thu thực tế'."
+    },
+    {
+      "id": "scene_24", "part_id": "part_03", "section": "Phần 3: Mua chung cư 4 tỷ cho thuê", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Hãy tiếp tục với ví dụ của chúng ta. Giả sử sau khi tính đến thời gian trống, bảo trì, chi phí vận hành và các khoản phải nộp, lợi nhuận ròng còn khoảng 93 triệu đồng mỗi năm. Tương đương khoảng 7 triệu 750 nghìn đồng mỗi tháng. Như vậy, từ một căn hộ trị giá 4 tỷ đồng, bạn thực tế chỉ thu về khoảng 93 triệu đồng một năm trong kịch bản giả định này.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "camera": "zoom_in",
+      "image_prompt": "Centered sleek dark translucent glassmorphic waterfall breakdown card over warm dark studio bokeh. Top header 'DOANH THU GỘP  →  LỢI NHUẬN RÒNG'. Clean horizontal visual flow: left silver box '132 TRIỆU / NĂM (GỘP)' → middle muted-red arrow '- CHI PHÍ & TRỐNG PHÒNG' → right glowing gold highlighted box '93 TRIỆU / NĂM (RÒNG)' with bold sub-metric '≈ 7,75 TRIỆU / THÁNG'."
+    },
+    {
+      "id": "scene_25", "part_id": "part_03", "section": "Phần 3: Mua chung cư 4 tỷ cho thuê", "shot_type": "broll_realistic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Và đây chính là điểm khác biệt lớn giữa doanh thu cho thuê và lợi nhuận cho thuê. Một căn hộ có thể mang lại cảm giác sở hữu tài sản rất lớn, nhưng dòng tiền thực tế lại không cao như nhiều người tưởng tượng.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.55, "camera": "zoom_out",
+      "image_prompt": "Cinematic moody evening shot of a Vietnamese apartment owner standing thoughtfully by a high-rise apartment glass window looking out at city lights, holding a set of keys and utility statement on a small wooden table nearby, deep cinematic shadows and warm amber indoor lamp glow, shallow depth of field."
+    },
+
+    {
+      "id": "scene_26", "part_id": "part_04", "section": "Phần 4: Đặt lên bàn cân", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Đến đây, chúng ta đã có những con số cơ bản. Hãy đặt hai lựa chọn cạnh nhau. Với phương án gửi tiết kiệm, 4 tỷ đồng ở mức lãi suất giả định 6% một năm tạo ra 240 triệu đồng tiền lãi. Tương đương 20 triệu đồng mỗi tháng nếu chia đều. Trong khi đó, với phương án mua chung cư cho thuê, căn hộ trị giá 4 tỷ đồng tạo ra khoảng 132 triệu đồng doanh thu cho thuê mỗi năm. Sau khi trừ các khoản chi phí giả định, lợi nhuận ròng còn khoảng 93 triệu đồng. Tương đương gần 7,75 triệu đồng mỗi tháng. Nếu chỉ xét thu nhập định kỳ, gửi tiết kiệm đang có lợi thế rõ ràng.",
+      "lead_in_s": 0.25, "tail_pause_s": 0.45, "camera": "infographic_2col",
+      "image_prompt": "Wide sleek dark translucent glassmorphic comparison table over blurred dark finance studio bokeh. Top bold gold title 'SO SÁNH DÒNG TIỀN TRONG 1 NĂM (VỐN 4 TỶ)'. Clean 3-column table: 'TIÊU CHÍ' | 'GỬI TIẾT KIỆM' (gold accent) | 'CHUNG CƯ CHO THUÊ'. Rows cleanly legible: 'Thu nhập năm: 240 triệu | 93 triệu (ròng)', 'Bình quân tháng: 20 triệu | 7,75 triệu', 'Công sức quản lý: Thấp | Cao hơn', 'Thanh khoản: Cao | Thấp hơn'."
+    },
+    {
+      "id": "scene_27", "part_id": "part_04", "section": "Phần 4: Đặt lên bàn cân", "shot_type": "host_studio", "mode": "veo", "uses_host": true,
+      "narration": "Nhưng có người sẽ phản biện: Khoan đã! Tôi mua chung cư đâu chỉ để lấy tiền thuê. Tôi còn kỳ vọng giá trị căn hộ tăng lên trong tương lai.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.40, "veo_window": [0.0, 0.96], "camera": "zoom_in",
+      "image_prompt": "Medium waist-up shot of the presenter positioned slightly right-of-center in the clean dark acoustic-wood studio, alert expressive posture raising one hand gently as if pausing to address a counter-argument, beside a floating dark translucent glassmorphic card on his left reading bold gold headline 'KHOAN ĐÃ!' and crisp white subtext 'CÒN KỲ VỌNG TĂNG GIÁ CĂN HỘ?'. Clean dark studio wall on right.",
+      "veo_prompt": "The Vietnamese studio host lifts his hand naturally in a polite 'hold on' gesture with an engaging expression toward the floating 'KHOAN ĐÃ! CÒN KỲ VỌNG TĂNG GIÁ CĂN HỘ?' glassmorphic card, smooth subtle dolly push-in."
+    },
+    {
+      "id": "scene_28", "part_id": "part_04", "section": "Phần 4: Đặt lên bàn cân", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Đây chính là điểm khiến bất động sản trở nên hấp dẫn. Bởi khác với tiền gửi ngân hàng, bất động sản có thể tạo ra hai nguồn lợi nhuận. Một là dòng tiền từ cho thuê. Hai là phần tăng giá của tài sản. Và nếu giá căn hộ tăng đủ mạnh, tổng lợi nhuận có thể vượt xa tiền gửi tiết kiệm.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.40, "camera": "zoom_in",
+      "image_prompt": "Centered sleek dark translucent glassmorphic diagram over dark skyline bokeh. Top bold gold title '2 NGUỒN LỢI NHUẬN CỦA BẤT ĐỘNG SẢN'. Two glowing gold-bordered boxes joined by a large '+' sign: Left box '01. DÒNG TIỀN CHO THUÊ' (key & coins icon) + Right box '02. TĂNG GIÁ TÀI SẢN' (rising green arrow & apartment tower icon)."
+    },
+    {
+      "id": "scene_29", "part_id": "part_04", "section": "Phần 4: Đặt lên bàn cân", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Nhưng chúng ta cần nhớ một điều. Giá nhà tăng không phải là điều chắc chắn, và mức tăng giá trên giấy không đồng nghĩa với tiền mặt đã nằm trong túi bạn. Bạn chỉ thực sự hiện thực hóa khoản lợi nhuận đó khi bán được tài sản, sau khi tính đến thuế, phí giao dịch và các chi phí liên quan. Vì vậy, thay vì tranh luận rằng bất động sản luôn tăng giá hay gửi tiết kiệm luôn an toàn hơn, hãy thử đặt ra một bài toán dài hạn.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.55, "camera": "zoom_in",
+      "image_prompt": "Centered sleek dark translucent glassmorphic insight card over moody dark studio bokeh. Bold gold centerpiece statement 'LỢI NHUẬN TRÊN GIẤY ≠ TIỀN MẶT TRONG TÚI'. Below it, clean minimalist white note 'Chỉ hiện thực hóa khi bán được nhà — sau thuế & phí giao dịch' with a subtle golden balance icon."
+    },
+
+    {
+      "id": "scene_30", "part_id": "part_05", "section": "Phần 5: Mô phỏng sau 5 năm", "shot_type": "host_studio", "mode": "veo", "uses_host": true,
+      "narration": "Đây có lẽ là phần quan trọng nhất của toàn bộ bài toán. Chúng ta sẽ giả định cả hai lựa chọn đều bắt đầu với 4 tỷ đồng và cùng đầu tư trong 5 năm.",
+      "lead_in_s": 0.25, "tail_pause_s": 0.40, "veo_window": [0.0, 0.96], "camera": "zoom_in",
+      "image_prompt": "Medium waist-up shot of the presenter positioned slightly right-of-center in the clean dark acoustic-wood studio, focused confident expression gesturing warmly toward a floating dark translucent glassmorphic card on his left reading top badge 'PHẦN QUAN TRỌNG NHẤT', bold gold headline 'SAU 5 NĂM: AI NHIỀU TIỀN HƠN?', and timeline bar '2026  ━━━━━▶  2031 · VỐN 4 TỶ'. Clean dark studio wall on right.",
+      "veo_prompt": "The Vietnamese studio host gestures confidently with an open palm toward the floating 'SAU 5 NĂM: AI NHIỀU TIỀN HƠN?' glassmorphic card, warm authoritative expression, natural blinking and smooth slow dolly push-in."
+    },
+    {
+      "id": "scene_31", "part_id": "part_05", "section": "Phần 5: Mô phỏng sau 5 năm", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Với phương án gửi tiết kiệm, chúng ta giữ nguyên giả định lãi suất 6% một năm và tái đầu tư toàn bộ tiền lãi. Sau 5 năm, số tiền đạt khoảng 5 tỷ 353 triệu đồng. Bây giờ, hãy chuyển sang phương án mua chung cư. Giả sử bạn mua căn hộ với giá 4 tỷ đồng. Trong 5 năm, căn hộ tạo ra tổng cộng khoảng 465 triệu đồng lợi nhuận cho thuê ròng, nếu mức lợi nhuận 93 triệu đồng mỗi năm được duy trì. Nhưng giá trị căn hộ sau 5 năm sẽ phụ thuộc vào diễn biến thị trường.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.40, "camera": "infographic_2col",
+      "image_prompt": "Wide sleek dark translucent glassmorphic baseline card over dark studio bokeh, split cleanly into 2 columns. Left column: gold bank icon, label 'GỬI TIẾT KIỆM 6% (LÃI KÉP 5 NĂM)', bold gold metric '5,353 TỶ ĐỒNG'. Right column: apartment icon, label 'CHUNG CƯ 4 TỶ (TIỀN THUÊ RÒNG 5 NĂM)', crisp white metric '+465 TRIỆU' and note '93 triệu/năm × 5 năm + Giá nhà sau 5 năm (?)'."
+    },
+    {
+      "id": "scene_32", "part_id": "part_05", "section": "Phần 5: Mô phỏng sau 5 năm", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Chúng ta hãy thử ba kịch bản. Kịch bản thứ nhất: Giá căn hộ không tăng. Sau 5 năm, căn hộ vẫn có giá 4 tỷ đồng. Cộng thêm 465 triệu đồng tiền thuê ròng tích lũy, tổng giá trị tài sản và dòng tiền đạt khoảng 4 tỷ 465 triệu đồng. Trong trường hợp này, phương án gửi tiết kiệm có lợi thế rất lớn. Kịch bản thứ hai: Giá căn hộ tăng trung bình 3% mỗi năm. Sau 5 năm, căn hộ trị giá khoảng 4 tỷ 637 triệu đồng. Cộng thêm 465 triệu đồng tiền thuê ròng, tổng giá trị đạt khoảng 5 tỷ 102 triệu đồng. Kết quả vẫn thấp hơn khoản tiền 5 tỷ 353 triệu đồng từ phương án gửi tiết kiệm.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "camera": "infographic_2col",
+      "image_prompt": "Wide sleek dark translucent glassmorphic scenario card split into 2 columns over dark bokeh. Left column: header 'KỊCH BẢN 1: GIÁ NHÀ +0%/NĂM', clean math '4,000 tỷ + 465 tr' = bold silver-white '4,465 TỶ' (tag: 'Thấp hơn gửi TK 5,353 tỷ'). Right column: header 'KỊCH BẢN 2: GIÁ NHÀ +3%/NĂM', clean math '4,637 tỷ + 465 tr' = bold silver-white '5,102 TỶ' (tag: 'Vẫn thấp hơn 5,353 tỷ')."
+    },
+    {
+      "id": "scene_33", "part_id": "part_05", "section": "Phần 5: Mô phỏng sau 5 năm", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Kịch bản thứ ba: Giá căn hộ tăng trung bình 5% mỗi năm. Sau 5 năm, căn hộ có giá trị khoảng 5 tỷ 105 triệu đồng. Cộng thêm 465 triệu đồng tiền thuê ròng, tổng giá trị đạt khoảng 5 tỷ 570 triệu đồng. Lúc này, phương án mua chung cư bắt đầu vượt lên trên gửi tiết kiệm.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "camera": "zoom_in",
+      "image_prompt": "Centered sleek dark translucent glassmorphic breakthrough card over warm golden city bokeh. Top glowing green-and-gold badge 'KỊCH BẢN 3: GIÁ CĂN HỘ TĂNG 5% / NĂM'. Center equation '5,105 TỶ (NHÀ) + 465 TRIỆU (THUÊ)' = huge glowing gold figure '5,570 TỶ ĐỒNG' with upward green badge 'VƯỢT GỬI TIẾT KIỆM (5,353 TỶ)'."
+    },
+    {
+      "id": "scene_34", "part_id": "part_05", "section": "Phần 5: Mô phỏng sau 5 năm", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Vậy điều gì đang diễn ra? Chúng ta có thể nhận thấy rằng, trong bài toán này, tiền thuê nhà không phải yếu tố quyết định duy nhất. Mức tăng giá của bất động sản mới là yếu tố có thể làm thay đổi hoàn toàn kết quả đầu tư.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "camera": "zoom_in",
+      "image_prompt": "Wide sleek dark translucent glassmorphic summary bar chart titled 'TỔNG TÀI SẢN SAU 5 NĂM (VỐN 4 TỶ)'. Four clean horizontal bars with crisp right-aligned numbers: 'Chung cư tăng 0%/năm: 4,465 TỶ' (grey), 'Chung cư tăng 3%/năm: 5,102 TỶ' (silver), 'Gửi tiết kiệm 6%/năm: 5,353 TỶ' (amber-gold), 'Chung cư tăng 5%/năm: 5,570 TỶ' (glowing emerald-gold). Subtle bottom footnote 'Mô phỏng giả định — chưa trừ phí bán nhà'."
+    },
+    {
+      "id": "scene_35", "part_id": "part_05", "section": "Phần 5: Mô phỏng sau 5 năm", "shot_type": "broll_realistic", "mode": "veo", "uses_host": false,
+      "narration": "Nếu căn hộ tăng giá tốt, người mua có thể đạt lợi nhuận cao hơn. Nhưng nếu giá nhà đi ngang trong nhiều năm, trong khi tiền thuê thấp, khoản đầu tư có thể kém hiệu quả hơn rất nhiều so với gửi tiết kiệm. Và đây cũng là lý do bạn không nên mua một căn hộ chỉ vì tin rằng giá bất động sản chắc chắn sẽ tăng. Bạn cần có cơ sở để đánh giá giá mua, nhu cầu thuê thực tế, nguồn cung căn hộ, vị trí, chất lượng dự án và khả năng thanh khoản.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.55, "veo_window": [0.0, 0.98], "camera": "skyline_glide",
+      "image_prompt": "Cinematic wide golden-hour aerial view of modern urban Ho Chi Minh City residential apartment districts and bridges along the Saigon River at sunset, warm amber sunlight reflecting off glass towers, crisp architectural depth, realistic documentary film grade.",
+      "veo_prompt": "Smooth slow cinematic aerial drone glide over the sunset Ho Chi Minh City apartment districts and riverfront bridges, warm golden sunlight glinting off tower windows, subtle traffic movement far below."
+    },
+
+    {
+      "id": "scene_36", "part_id": "part_06", "section": "Phần 6: Rủi ro thường bị bỏ qua", "shot_type": "host_studio", "mode": "veo", "uses_host": true,
+      "narration": "Có một điều rất quan trọng mà chúng ta cần nhìn nhận. Đầu tư không chỉ là câu chuyện lợi nhuận. Đó còn là câu chuyện về rủi ro, dòng tiền và khả năng chịu đựng của người sở hữu tài sản.",
+      "lead_in_s": 0.25, "tail_pause_s": 0.40, "veo_window": [0.0, 0.96], "camera": "zoom_in",
+      "image_prompt": "Medium waist-up shot of the presenter positioned slightly right-of-center in the clean dark acoustic-wood studio, calm serious authoritative demeanor gesturing subtly toward a floating dark translucent glassmorphic card on his left reading top badge 'PHẦN 6 · GÓC NHÌN THỰC TẾ', bold gold headline 'RỦI RO NHÀ ĐẦU TƯ THƯỜNG BỎ QUA' with a refined minimal shield icon. Clean dark studio wall on right.",
+      "veo_prompt": "The Vietnamese studio host speaks calmly with grounded authority, subtle nod and composed hand gesture toward the floating 'RỦI RO NHÀ ĐẦU TƯ THƯỜNG BỎ QUA' glassmorphic card, smooth slow dolly push-in."
+    },
+    {
+      "id": "scene_37", "part_id": "part_06", "section": "Phần 6: Rủi ro thường bị bỏ qua", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Với tiền gửi tiết kiệm, rủi ro lớn nằm ở việc lãi suất có thể thay đổi khi tái tục, sức mua của đồng tiền bị ảnh hưởng bởi lạm phát và rủi ro liên quan đến tổ chức nhận tiền gửi. Vì vậy, người gửi tiền cần lựa chọn ngân hàng uy tín, tìm hiểu quy định bảo hiểm tiền gửi và không nên mặc định rằng mọi khoản tiền đều được bảo hiểm toàn bộ.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.40, "camera": "zoom_in",
+      "image_prompt": "Centered sleek dark translucent glassmorphic card over blurred dark bank hall bokeh. Top bold gold title 'RỦI RO CỦA TIỀN GỬI TIẾT KIỆM'. Three clean horizontal gold-bordered rows with minimal icons: '01. LÃI SUẤT THAY ĐỔI KHI TÁI TỤC', '02. LẠM PHÁT BÀO MÒN SỨC MUA', '03. CHỌN NGÂN HÀNG UY TÍN & HIỂU BẢO HIỂM TIỀN GỬI'."
+    },
+    {
+      "id": "scene_38", "part_id": "part_06", "section": "Phần 6: Rủi ro thường bị bỏ qua", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Còn với bất động sản, rủi ro lại đa dạng hơn. Thứ nhất là rủi ro thanh khoản. Khi cần tiền gấp, bạn không thể chia nhỏ căn hộ để bán một phần như cách rút một phần tiền tiết kiệm. Có thể bạn phải mất nhiều tháng tìm người mua, thậm chí chấp nhận bán thấp hơn kỳ vọng. Thứ hai là rủi ro dòng tiền. Căn hộ có thể không có khách thuê trong nhiều tháng. Khách thuê có thể trả nhà sớm, thanh toán chậm hoặc làm hư hỏng nội thất. Thứ ba là rủi ro pháp lý và chất lượng tài sản. Một căn hộ có vị trí đẹp nhưng hồ sơ pháp lý không rõ ràng, chất lượng xây dựng kém hoặc dự án gặp vấn đề vẫn có thể trở thành khoản đầu tư rất khó xử lý.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "camera": "zoom_in",
+      "image_prompt": "Centered sleek dark translucent glassmorphic 2x2 grid card over moody dark skyline bokeh. Top bold gold title '4 RỦI RO LỚN CỦA CHUNG CƯ CHO THUÊ'. Four frosted dark boxes with minimal amber icons: '01. THANH KHOẢN THẤP (Khó bán gấp)', '02. DÒNG TIỀN (Trống phòng, hư hại nội thất)', '03. PHÁP LÝ & CHẤT LƯỢNG DỰ ÁN', '04. TẬP TRUNG TOÀN BỘ 4 TỶ VÀO 1 TÀI SẢN'."
+    },
+    {
+      "id": "scene_39", "part_id": "part_06", "section": "Phần 6: Rủi ro thường bị bỏ qua", "shot_type": "broll_realistic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Và cuối cùng là rủi ro tập trung tài sản. Nếu bạn dùng toàn bộ 4 tỷ đồng để mua một căn hộ, phần lớn tài sản của bạn sẽ tập trung vào duy nhất một bất động sản. Điều đó có nghĩa là bạn đang đặt rất nhiều kỳ vọng vào một tài sản, một vị trí và một thị trường cụ thể. Đây là điều cần cân nhắc, đặc biệt nếu 4 tỷ đồng là toàn bộ số tiền tích lũy của gia đình.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.55, "camera": "zoom_out",
+      "image_prompt": "Cinematic moody quiet wide shot of an empty modern Vietnamese apartment living room at dusk with curtains half-drawn, muted cool twilight shadows outside the glass window and a single subtle warm wall light inside, evoking stillness and the weight of tying all family savings into one vacant property."
+    },
+
+    {
+      "id": "scene_40", "part_id": "part_07", "section": "Phần 7: Nên chọn phương án nào?", "shot_type": "host_studio", "mode": "veo", "uses_host": true,
+      "narration": "Sau tất cả những phân tích trên, có lẽ bạn đang chờ đợi một câu trả lời rõ ràng. Vậy nếu có 4 tỷ đồng, tôi sẽ chọn gửi tiết kiệm hay mua chung cư cho thuê? Câu trả lời là: điều đó phụ thuộc vào mục tiêu tài chính của bạn.",
+      "lead_in_s": 0.25, "tail_pause_s": 0.40, "veo_window": [0.0, 0.96], "camera": "zoom_in",
+      "image_prompt": "Medium waist-up shot of the presenter positioned slightly right-of-center in the clean dark acoustic-wood studio, warm balanced wise smile gesturing openly toward a floating dark translucent glassmorphic card on his left reading bold gold headline '4 TỶ: CHỌN PHƯƠNG ÁN NÀO?' and crisp white answer 'PHỤ THUỘC VÀO MỤC TIÊU TÀI CHÍNH CỦA BẠN'. Clean dark studio wall on right.",
+      "veo_prompt": "The Vietnamese studio host smiles warmly and makes a calm balanced open-hand gesture presenting the floating '4 TỶ: CHỌN PHƯƠNG ÁN NÀO?' glassmorphic card, gentle nod and smooth slow dolly push-in."
+    },
+    {
+      "id": "scene_41", "part_id": "part_07", "section": "Phần 7: Nên chọn phương án nào?", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Nếu bạn ưu tiên sự ổn định, cần nguồn tiền linh hoạt, không muốn quản lý người thuê nhà và không muốn đối mặt với những vấn đề phát sinh từ bất động sản, gửi tiết kiệm có thể là lựa chọn phù hợp hơn. Đặc biệt, nếu đây là toàn bộ số tiền tích lũy của bạn, việc giữ khả năng tiếp cận tiền mặt có ý nghĩa rất lớn. Ngược lại, nếu bạn đã có một khoản dự phòng tài chính riêng, không cần sử dụng số tiền đầu tư trong thời gian dài, hiểu rõ thị trường bất động sản và tìm được một căn hộ có giá mua hợp lý, nhu cầu thuê thực tế tốt, pháp lý minh bạch, thì mua chung cư có thể là một lựa chọn đáng cân nhắc.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "camera": "infographic_2col",
+      "image_prompt": "Wide sleek dark translucent glassmorphic decision guide split into 2 columns over dark warm bokeh. Left column: bold gold header 'CHỌN GỬI TIẾT KIỆM KHI' with crisp white bullets '• Ưu tiên ổn định & tiền mặt linh hoạt', '• Không muốn tốn công quản lý thuê', '• Đây là toàn bộ vốn tích lũy'. Right column: bold emerald-gold header 'CHỌN MUA CHUNG CƯ KHI' with crisp white bullets '• Đã có quỹ dự phòng riêng', '• Vốn nhàn rỗi dài hạn & hiểu thị trường', '• Giá mua tốt, nhu cầu thuê thật, pháp lý sạch'."
+    },
+    {
+      "id": "scene_42", "part_id": "part_07", "section": "Phần 7: Nên chọn phương án nào?", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Tuy nhiên, đừng mua chỉ vì nghĩ rằng bất động sản không bao giờ giảm giá. Và cũng đừng gửi tiết kiệm chỉ vì cho rằng ngân hàng luôn mang lại lợi nhuận tốt nhất. Có một lựa chọn khác mà nhiều người thường bỏ qua. Đó là không nhất thiết phải đưa toàn bộ 4 tỷ đồng vào một kênh đầu tư duy nhất. Bạn có thể phân bổ tài sản theo mục tiêu của mình. Chẳng hạn, một phần tiền được giữ trong tiền gửi ngân hàng để bảo đảm tính linh hoạt và tạo thu nhập ổn định. Phần còn lại chỉ được sử dụng để đầu tư bất động sản khi tìm được cơ hội thực sự tốt. Đây không phải công thức phân bổ phù hợp với tất cả mọi người, mà là một cách tư duy: không để toàn bộ tương lai tài chính phụ thuộc vào một quyết định duy nhất.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.45, "camera": "zoom_in",
+      "image_prompt": "Centered sleek dark translucent glassmorphic strategy card over warm studio bokeh. Top badge 'LỰA CHỌN THỨ 3 · TƯ DUY PHÂN BỔ'. Bold gold headline 'KHÔNG BỎ HẾT 4 TỶ VÀO 1 KÊNH DUY NHẤT'. Clean sleek golden pie/allocation ring separating 'TIỀN GỬI NGÂN HÀNG (Linh hoạt & thu nhập ổn định)' and 'CƠ HỘI BẤT ĐỘNG SẢN (Chỉ xuống tiền khi thực sự tốt)'."
+    },
+    {
+      "id": "scene_43", "part_id": "part_07", "section": "Phần 7: Nên chọn phương án nào?", "shot_type": "broll_realistic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Bởi suy cho cùng, điều quan trọng không phải là bạn sở hữu một căn hộ hay có một cuốn sổ tiết kiệm lớn. Điều quan trọng là tài sản đó phải phục vụ được mục tiêu cuộc sống, tạo ra giá trị thực và không khiến bạn rơi vào tình trạng áp lực tài chính.",
+      "lead_in_s": 0.15, "tail_pause_s": 0.55, "camera": "zoom_in",
+      "image_prompt": "Cinematic warm golden-hour shot of a happy Vietnamese family (parents and young child) relaxing together peacefully in a bright sunlit modern living room overlooking Saigon greenery, serene warm joyful ambiance, rich natural cinema color grading, shallow depth of field."
+    },
+
+    {
+      "id": "scene_44", "part_id": "part_08", "section": "Phần 8: Kết video & CTA", "shot_type": "host_studio", "mode": "veo", "uses_host": true,
+      "narration": "Nếu hôm nay bạn có trong tay 4 tỷ đồng, bạn sẽ chọn gửi tiết kiệm ngân hàng để nhận lãi ổn định, hay mua chung cư để cho thuê và chờ đợi giá trị tài sản tăng lên? Hãy để lại lựa chọn và lý do của bạn trong phần bình luận. COLAI 's Finance rất muốn biết cách bạn nhìn nhận bài toán đầu tư này. Nếu thấy video hữu ích, đừng quên nhấn Like, đăng ký kênh và bật chuông thông báo để không bỏ lỡ những phân tích tài chính tiếp theo.",
+      "lead_in_s": 0.20, "tail_pause_s": 0.40, "veo_window": [0.0, 0.98], "camera": "zoom_in",
+      "image_prompt": "Medium waist-up shot of the presenter positioned slightly right-of-center in the clean dark acoustic-wood studio, warm engaging smile inviting viewers to comment, gesturing toward a floating dark translucent glassmorphic card on his left reading bold gold headline '4 TỶ ĐỒNG — BẠN SẼ CHỌN GÌ?' with clean icons below for 'BÌNH LUẬN · LIKE · ĐĂNG KÝ KÊNH COLAI 's Finance'. Clean dark studio wall on right.",
+      "veo_prompt": "The Vietnamese studio host smiles warmly at the camera, nods encouragingly and gestures warmly toward the floating '4 TỶ ĐỒNG — BẠN SẼ CHỌN GÌ?' glassmorphic card as if inviting viewer comments, smooth slow dolly push-in."
+    },
+    {
+      "id": "scene_45", "part_id": "part_08", "section": "Phần 8: Kết video & CTA", "shot_type": "glass_infographic", "mode": "ken_burns", "uses_host": false,
+      "narration": "Bởi vì trong đầu tư, kiếm được tiền đã khó, nhưng sử dụng đồng tiền đúng cách để tạo ra sự thịnh vượng lâu dài còn quan trọng hơn. Cảm ơn các bạn đã theo dõi. Hẹn gặp lại trong những video tiếp theo của COLAI 's Finance.",
+      "lead_in_s": 0.15, "tail_pause_s": 1.50, "camera": "title_outro",
+      "image_prompt": "Cinematic wide outro card over a glowing nighttime Ho Chi Minh City skyline with soft golden bokeh. Centered sleek dark translucent glassmorphic frame with thin glowing gold border displaying bold gold emblem 'COLAI 's Finance', elegant crisp white quote 'Kiếm được tiền đã khó — Dùng tiền đúng cách còn quan trọng hơn', and subtle clean footer 'CẢM ƠN CÁC BẠN ĐÃ THEO DÕI · HẸN GẶP LẠI'."
     }
   ]
 }

@@ -1,0 +1,27 @@
+1
+00:00:00,250 --> 00:00:18,754
+Trước tiên, hãy bắt đầu với phương án đơn giản nhất: gửi tiết kiệm ngân hàng. Giả sử bạn có 4 tỷ đồng và quyết định gửi toàn bộ số tiền này vào ngân hàng với mức lãi suất giả định là 6% một năm. Đây là mức lãi suất dùng để mô phỏng, không phải cam kết rằng ngân hàng sẽ duy trì mức lãi này trong suốt 5 năm.
+
+2
+00:00:19,304 --> 00:00:35,048
+Vậy mỗi năm bạn nhận được bao nhiêu tiền? Phép tính rất đơn giản. 4 tỷ đồng nhân với 6%, tương đương 240 triệu đồng tiền lãi mỗi năm. Chia đều cho 12 tháng, bạn có khoảng 20 triệu đồng tiền lãi mỗi tháng.
+
+3
+00:00:35,598 --> 00:00:56,718
+Hãy thử hình dung. Bạn không cần tìm người thuê nhà, không phải sửa chữa căn hộ, không phải xử lý những vấn đề phát sinh với khách thuê. Khoản tiền của bạn vẫn nằm trong ngân hàng và tạo ra thu nhập theo mức lãi suất đã thỏa thuận trong kỳ hạn gửi. Đây chính là ưu điểm lớn nhất của tiền gửi tiết kiệm: tính đơn giản, khả năng dự đoán và mức độ thuận tiện.
+
+4
+00:00:57,318 --> 00:01:36,390
+Nhưng câu chuyện chưa dừng lại ở đó. Nếu bạn không rút tiền lãi ra tiêu dùng mà tiếp tục tái đầu tư, sức mạnh của lãi kép sẽ bắt đầu phát huy tác dụng. Giả sử lãi suất 6% được duy trì ổn định và toàn bộ tiền lãi được nhập vào vốn sau mỗi năm. Sau năm thứ nhất, 4 tỷ đồng trở thành 4 tỷ 240 triệu đồng. Sau năm thứ hai, số tiền tăng lên khoảng 4 tỷ 494 triệu đồng. Sau năm thứ ba, khoảng 4 tỷ 764 triệu đồng. Sau năm thứ tư, khoảng 5 tỷ 050 triệu đồng. Và sau năm thứ năm, tổng số tiền đạt khoảng 5 tỷ 353 triệu đồng.
+
+5
+00:01:36,990 --> 00:01:42,102
+Hơn 1,35 tỷ đồng tiền lãi sau 5 năm là một con số đáng kể.
+
+6
+00:01:42,702 --> 00:02:20,478
+Tuy nhiên, có một vấn đề mà chúng ta không thể bỏ qua. Lãi suất tiết kiệm không cố định mãi mãi. Khi khoản tiền gửi đáo hạn, bạn phải gửi lại theo mức lãi suất mới tại thời điểm đó. Nếu lãi suất thị trường giảm, lợi nhuận trong những năm tiếp theo cũng sẽ giảm. Ngoài ra, còn có yếu tố lạm phát. Nếu giá cả hàng hóa, dịch vụ và chi phí sinh hoạt tăng lên theo thời gian, thì hơn 5 tỷ đồng sau 5 năm không còn có sức mua giống như hơn 5 tỷ đồng ở hiện tại. Nói cách khác, tiền gửi tiết kiệm có thể giúp bạn bảo toàn và gia tăng số tiền danh nghĩa, nhưng chưa chắc bảo toàn hoàn toàn sức mua của tài sản.
+
+7
+00:02:21,078 --> 00:02:31,470
+Vậy còn phương án mua chung cư cho thuê thì sao? Liệu một căn hộ có thể tạo ra thu nhập tốt hơn, đồng thời giúp tài sản tăng giá? Hãy cùng phân tích.

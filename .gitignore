@@ -4,6 +4,9 @@ __pycache__/
 *.venv/
 .venv/
 
+# Local AI model weights
+models/
+
 # Heavy generated media & renders (keep brand/characters/ tracked)
 projects/*/01_audio/*.mp3
 projects/*/01_audio/*.wav
@@ -17,3 +20,6 @@ projects/*/05_output/*.wav
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Large rendered thumbnails stay local
+projects/*/05_output/thumbnail*.png

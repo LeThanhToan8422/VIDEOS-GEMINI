@@ -1,0 +1,27 @@
+1
+00:00:00,200 --> 00:00:21,728
+Bây giờ, hãy tưởng tượng bạn không gửi 4 tỷ đồng vào ngân hàng. Thay vào đó, bạn dùng số tiền này để mua một căn hộ chung cư với mục đích cho thuê. Bạn kỳ vọng rằng mỗi tháng sẽ có người thuê nhà, tiền thuê sẽ trở thành một nguồn thu nhập thụ động, còn giá trị căn hộ có thể tăng theo thời gian. Đây là suy nghĩ rất phổ biến của những người muốn đầu tư bất động sản.
+
+2
+00:00:22,278 --> 00:01:10,134
+Nhưng trước khi quyết định, chúng ta cần trả lời một câu hỏi quan trọng: Một căn hộ trị giá 4 tỷ đồng thực sự tạo ra bao nhiêu tiền thuê? Hãy lấy một ví dụ giả định. Bạn mua một căn hộ có tổng giá vốn là 4 tỷ đồng và cho thuê với giá 11 triệu đồng mỗi tháng. Một năm, khoản thu nhập cho thuê đạt: 11 triệu nhân với 12 tháng, bằng 132 triệu đồng. Chia 132 triệu cho giá trị căn hộ 4 tỷ đồng, chúng ta có tỷ suất cho thuê khoảng 3,3% mỗi năm. Con số này không phải được lựa chọn ngẫu nhiên. Theo dữ liệu thị trường được REFI công bố cho quý II năm 2026, tỷ suất cho thuê căn hộ tại TP.HCM được ghi nhận khoảng 3,3% trên giá trị bất động sản. Đây là tỷ suất gộp, chưa trừ các khoản chi phí.
+
+3
+00:01:10,734 --> 00:01:32,742
+Vậy 3,3% có nghĩa là gì? Có nghĩa là với 4 tỷ đồng đầu tư vào căn hộ, bạn thu về khoảng 132 triệu đồng tiền thuê mỗi năm, trước khi trừ chi phí. Nghe có vẻ không quá tệ. Nhưng vấn đề là 132 triệu đồng này chưa phải số tiền bạn thực sự bỏ túi. Bạn cần tính đến ít nhất bốn khoản chi phí.
+
+4
+00:01:33,292 --> 00:02:03,724
+Thứ nhất: thời gian căn hộ không có người thuê. Không phải lúc nào căn hộ cũng có khách thuê liên tục. Có thể khách cũ trả nhà, bạn mất một hoặc hai tháng để tìm người mới. Trong thời gian đó, căn hộ vẫn tồn tại những chi phí nhưng không tạo ra doanh thu. Thứ hai: chi phí sửa chữa và bảo trì. Máy lạnh hỏng, thiết bị vệ sinh cần thay thế, đồ nội thất xuống cấp hoặc căn hộ cần sơn sửa sau khi khách chuyển đi. Đây đều là những khoản chi phí mà chủ nhà phải tính đến.
+
+5
+00:02:04,274 --> 00:02:32,690
+Thứ ba: phí quản lý và các chi phí liên quan. Một số khoản phí quản lý, bảo trì, môi giới tìm khách thuê hoặc các chi phí vận hành có thể làm giảm đáng kể lợi nhuận. Thứ tư: thuế và nghĩa vụ tài chính. Thu nhập từ cho thuê tài sản có thể phát sinh nghĩa vụ thuế tùy quy định và ngưỡng áp dụng tại thời điểm phát sinh doanh thu. Vì vậy, nếu chỉ nhìn vào số tiền thuê mỗi tháng rồi cho rằng đó là lợi nhuận thực tế, bạn có thể đang đánh giá quá cao hiệu quả đầu tư.
+
+6
+00:02:33,240 --> 00:02:55,800
+Hãy tiếp tục với ví dụ của chúng ta. Giả sử sau khi tính đến thời gian trống, bảo trì, chi phí vận hành và các khoản phải nộp, lợi nhuận ròng còn khoảng 93 triệu đồng mỗi năm. Tương đương khoảng 7 triệu 750 nghìn đồng mỗi tháng. Như vậy, từ một căn hộ trị giá 4 tỷ đồng, bạn thực tế chỉ thu về khoảng 93 triệu đồng một năm trong kịch bản giả định này.
+
+7
+00:02:56,400 --> 00:03:08,160
+Và đây chính là điểm khác biệt lớn giữa doanh thu cho thuê và lợi nhuận cho thuê. Một căn hộ có thể mang lại cảm giác sở hữu tài sản rất lớn, nhưng dòng tiền thực tế lại không cao như nhiều người tưởng tượng.

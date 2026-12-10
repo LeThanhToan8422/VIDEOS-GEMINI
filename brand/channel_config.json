@@ -1,5 +1,5 @@
 {
-  "channel_name": "COLAI Finance",
+  "channel_name": "COLAI 's Finance",
   "channel_pronunciation_vi": "Cô Lai Finance",
   "active_style": "realistic_studio",
   "video": {
@@ -23,6 +23,6 @@
     "video_model": "Veo 3.1 - Lite (Frames to Video, 16:9, 720p, 8s, x1, 10 credits)",
     "silent_mode": true
   },
-  "default_character": "brand/characters/host_realistic.jpg",
+  "default_character": "brand/characters/host_realistic.png",
   "legacy_2d_character": "brand/characters/minh_host.jpg"
 }

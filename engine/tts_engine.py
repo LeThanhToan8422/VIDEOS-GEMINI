@@ -21,7 +21,7 @@ def probe_duration(media_path: Path) -> float:
     return float(out)
 
 
-async def synth_one(text: str, out_mp3: Path, voice: str, retries: int = 6) -> bool:
+async def synth_one(text: str, out_mp3: Path, voice: str, retries: int = 12) -> bool:
     for attempt in range(1, retries + 1):
         try:
             comm = edge_tts.Communicate(text, voice)
@@ -34,8 +34,49 @@ async def synth_one(text: str, out_mp3: Path, voice: str, retries: int = 6) -> b
                 return True
         except Exception as exc:
             print(f"    [retry {attempt}/{retries}] {exc}", flush=True)
-            await asyncio.sleep(1.0 * attempt)
+            await asyncio.sleep(min(2.5, 0.8 * attempt))
     return False
+
+
+def split_sentences(text: str, max_len: int = 260):
+    """Split long narration into sentence-aligned chunks (edge-tts is flaky on very long text)."""
+    import re
+    parts = re.split(r"(?<=[.?!:])\s+", text.strip())
+    chunks, cur = [], ""
+    for p in parts:
+        if cur and len(cur) + 1 + len(p) > max_len:
+            chunks.append(cur)
+            cur = p
+        else:
+            cur = f"{cur} {p}".strip()
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
+async def synth_long(text: str, out_mp3: Path, voice: str, max_len: int = 260) -> bool:
+    """Chunked synthesis + ffmpeg concat with a short natural pause between chunks."""
+    if len(text) <= max_len:
+        return await synth_one(text, out_mp3, voice, retries=5)
+    chunks = split_sentences(text, max_len)
+    tmp_files = []
+    for i, ch in enumerate(chunks):
+        tmp = out_mp3.with_name(f"{out_mp3.stem}_part{i}.mp3")
+        if not await synth_one(ch, tmp, voice, retries=5):
+            for t in tmp_files:
+                t.unlink(missing_ok=True)
+            return False
+        tmp_files.append(tmp)
+        await asyncio.sleep(0.3)
+    list_file = out_mp3.with_name(f"{out_mp3.stem}_concat.txt")
+    list_file.write_text("".join(f"file '{t.name}'\n" for t in tmp_files), encoding="utf-8")
+    cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-f", "concat", "-safe", "0",
+           "-i", str(list_file), "-ar", "24000", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "96k", str(out_mp3)]
+    ok = subprocess.run(cmd).returncode == 0
+    for t in tmp_files:
+        t.unlink(missing_ok=True)
+    list_file.unlink(missing_ok=True)
+    return ok and out_mp3.exists() and out_mp3.stat().st_size > 1500
 
 
 async def run_tts(project_dir: Path, force: bool = False):
@@ -53,6 +94,7 @@ async def run_tts(project_dir: Path, force: bool = False):
     manifest = []
     total_speech_s = 0.0
 
+    failed = []
     for scene in sb["scenes"]:
         sid = scene["id"]
         mp3_path = audio_dir / f"{sid}.mp3"
@@ -64,9 +106,17 @@ async def run_tts(project_dir: Path, force: bool = False):
             print(f"  {sid}: cached ({dur:.2f}s)", flush=True)
         else:
             print(f"  {sid}: synthesizing...", flush=True)
-            ok = await synth_one(spoken_text, mp3_path, voice)
+            ok = False
+            # Progressive chunk sizes: the free service is flaky on long strings
+            for max_len in (260, 150, 90):
+                ok = await synth_long(spoken_text, mp3_path, voice, max_len)
+                if ok:
+                    break
+                print(f"    [fallback] retrying {sid} with smaller chunks (<{max_len})", flush=True)
             if not ok:
-                raise RuntimeError(f"TTS failed for {sid} after retries.")
+                print(f"  {sid}: FAILED (will be listed at the end; rerun to retry)", flush=True)
+                failed.append(sid)
+                continue
             dur = probe_duration(mp3_path)
             print(f"  {sid}: OK ({dur:.2f}s)", flush=True)
             await asyncio.sleep(0.4)
@@ -82,6 +132,9 @@ async def run_tts(project_dir: Path, force: bool = False):
     manifest_path = audio_dir / "audio_manifest.json"
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[DONE] Synthesized {len(manifest)} scenes. Pure speech duration: {total_speech_s:.2f}s")
+    if failed:
+        print(f"[WARN] Still missing audio for: {', '.join(failed)} — rerun this command to retry.")
+        raise SystemExit(2)
 
 
 def main():

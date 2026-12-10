@@ -12,6 +12,7 @@ VIDEOS_GEMINI/
 ├── brand/                         # Nhận diện dùng chung cho MỌI tập (không lặp lại)
 │   ├── channel_config.json        # Cấu hình giọng đọc, 1080p 30fps, nhạc nền, model Flow
 │   ├── style_bible.md             # Quy chuẩn nét vẽ, bảng màu, nhân vật
+│   ├── production_rules.md        # ⭐ Quy tắc sản xuất rút ra từ góp ý (không dấu Gemini, ảnh khớp thoại, video hấp dẫn)
 │   ├── style_prompts.json         # Tiền tố/hậu tố khóa phong cách ảnh & chuyển động Veo
 │   └── characters/
 │       ├── host_realistic_prompt.txt  # Prompt tạo ảnh gốc MC người thật (Nano Banana 3 – 0 tín dụng)
@@ -54,6 +55,9 @@ python engine/tts_engine.py ep02_chu-de-moi
 
 # 3. Xuất bộ prompt ảnh (Nano Banana 3) & chuyển động (Veo 3.1 Lite)
 python engine/prompt_exporter.py ep02_chu-de-moi
+
+# 3b. Kiểm tra storyboard theo brand/production_rules.md (cảnh ≤10s, không lặp ảnh/camera, có banner mỗi Phần...)
+python engine/storyboard_lint.py ep02_chu-de-moi
 
 # 4. (Sau khi tải clip Veo từ Google Flow về Downloads) Gom vào 03_clips/
 python engine/import_flow.py ep02_chu-de-moi --type clips --scenes scene_01 scene_02 scene_07

@@ -1,0 +1,23 @@
+1
+00:00:00,250 --> 00:00:09,490
+Đây có lẽ là phần quan trọng nhất của toàn bộ bài toán. Chúng ta sẽ giả định cả hai lựa chọn đều bắt đầu với 4 tỷ đồng và cùng đầu tư trong 5 năm.
+
+2
+00:00:10,040 --> 00:00:41,600
+Với phương án gửi tiết kiệm, chúng ta giữ nguyên giả định lãi suất 6% một năm và tái đầu tư toàn bộ tiền lãi. Sau 5 năm, số tiền đạt khoảng 5 tỷ 353 triệu đồng. Bây giờ, hãy chuyển sang phương án mua chung cư. Giả sử bạn mua căn hộ với giá 4 tỷ đồng. Trong 5 năm, căn hộ tạo ra tổng cộng khoảng 465 triệu đồng lợi nhuận cho thuê ròng, nếu mức lợi nhuận 93 triệu đồng mỗi năm được duy trì. Nhưng giá trị căn hộ sau 5 năm sẽ phụ thuộc vào diễn biến thị trường.
+
+3
+00:00:42,150 --> 00:01:25,564
+Chúng ta hãy thử ba kịch bản. Kịch bản thứ nhất: Giá căn hộ không tăng. Sau 5 năm, căn hộ vẫn có giá 4 tỷ đồng. Cộng thêm 465 triệu đồng tiền thuê ròng tích lũy, tổng giá trị tài sản và dòng tiền đạt khoảng 4 tỷ 465 triệu đồng. Trong trường hợp này, phương án gửi tiết kiệm có lợi thế rất lớn. Kịch bản thứ hai: Giá căn hộ tăng trung bình 3% mỗi năm. Sau 5 năm, căn hộ trị giá khoảng 4 tỷ 637 triệu đồng. Cộng thêm 465 triệu đồng tiền thuê ròng, tổng giá trị đạt khoảng 5 tỷ 102 triệu đồng. Kết quả vẫn thấp hơn khoản tiền 5 tỷ 353 triệu đồng từ phương án gửi tiết kiệm.
+
+4
+00:01:26,164 --> 00:01:46,274
+Kịch bản thứ ba: Giá căn hộ tăng trung bình 5% mỗi năm. Sau 5 năm, căn hộ có giá trị khoảng 5 tỷ 105 triệu đồng. Cộng thêm 465 triệu đồng tiền thuê ròng, tổng giá trị đạt khoảng 5 tỷ 570 triệu đồng. Lúc này, phương án mua chung cư bắt đầu vượt lên trên gửi tiết kiệm.
+
+5
+00:01:46,874 --> 00:02:00,794
+Vậy điều gì đang diễn ra? Chúng ta có thể nhận thấy rằng, trong bài toán này, tiền thuê nhà không phải yếu tố quyết định duy nhất. Mức tăng giá của bất động sản mới là yếu tố có thể làm thay đổi hoàn toàn kết quả đầu tư.
+
+6
+00:02:01,394 --> 00:02:28,224
+Nếu căn hộ tăng giá tốt, người mua có thể đạt lợi nhuận cao hơn. Nhưng nếu giá nhà đi ngang trong nhiều năm, trong khi tiền thuê thấp, khoản đầu tư có thể kém hiệu quả hơn rất nhiều so với gửi tiết kiệm. Và đây cũng là lý do bạn không nên mua một căn hộ chỉ vì tin rằng giá bất động sản chắc chắn sẽ tăng. Bạn cần có cơ sở để đánh giá giá mua, nhu cầu thuê thực tế, nguồn cung căn hộ, vị trí, chất lượng dự án và khả năng thanh khoản.

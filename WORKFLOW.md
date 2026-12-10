@@ -1,4 +1,7 @@
-# SOP — Quy Trình Sản Xuất Video COLAI Finance (Dành Cho AI Agent)
+# SOP — Quy Trình Sản Xuất Video COLAI 's Finance (Dành Cho AI Agent)
+
+> ⚠️ **BẮT BUỘC đọc trước:** [`brand/production_rules.md`](brand/production_rules.md) — các quy tắc rút ra từ góp ý của chủ kênh (không dấu ấn Gemini/Veo, ảnh khớp từng đoạn thoại & không lặp, video phải hấp dẫn: chuyển cảnh/banner/callout/SFX). Sau khi chia storyboard chạy `python engine/storyboard_lint.py <slug>` và sửa đến khi đạt.
+
 
 Khi người dùng gửi một kịch bản video mới vào workspace `d:\Projects\VIDEOS_GEMINI`, thực hiện chính xác **6 bước chuẩn** dưới đây:
 
@@ -11,15 +14,16 @@ Khi người dùng gửi một kịch bản video mới vào workspace `d:\Proje
    ```
 2. Lưu nguyên văn kịch bản người dùng gửi vào `projects/<slug>/script.md`.
 
-## Bước 2: Chia phân cảnh (`storyboard.json`) theo công thức Hybrid tiết kiệm tín dụng
-* Mỗi phân cảnh dài khoảng **5–9 giây** (1–3 câu lời dẫn tự nhiên).
+## Bước 2: Chia phân cảnh (`storyboard.json`) theo nhịp nhanh & tiết kiệm tín dụng
+* **Nhịp dựng bắt buộc (5–8 giây/cảnh, 100–130+ cảnh cho video 12 phút):** Mỗi 1–2 câu thoại phải có **1 ảnh/cảnh riêng khớp sát nội dung đang đọc** (ví dụ: nhắc tới đi chợ/lạm phát/lãi suất/chung cư/sửa máy lạnh/pháp lý… đều có ảnh minh họa riêng, **không lặp lại hoặc giữ 1 ảnh suốt 30–40 giây**).
 * Áp dụng chiến lược **Hybrid** cho phong cách **MC người thật studio tối + đồ họa kính mờ** (tối ưu hạn mức 1.000 tín dụng/tháng của Google AI Pro):
   * Phân loại `shot_type` cho từng cảnh:
     * `"host_studio"`: MC người thật mặc vest xanh navy trong studio tối đèn ấm (kèm thẻ kính mờ nổi bên cạnh).
     * `"broll_realistic"`: Cảnh quay điện ảnh đời thực tại Việt Nam (chung cư TP.HCM, ngân hàng, gia đình, văn phòng…).
     * `"glass_infographic"`: Bảng số liệu / biểu đồ so sánh dạng kính mờ (glassmorphic) trên nền studio tối bokeh.
-  * **`"mode": "veo"` (~35–45% số cảnh, 10 tín dụng/clip):** Bắt buộc cho **toàn bộ cảnh có MC người thật (`host_studio`)** và các cảnh **B-roll đinh** cần chuyển động sống động.
-  * **`"mode": "ken_burns"` (~55–65% số cảnh, 0 tín dụng):** Dùng cho **bảng kính mờ (`glass_infographic`), B-roll phong cảnh/tĩnh vật**, kết hợp các preset camera mượt trong `render_engine.py`:
+  * **`"mode": "veo"` (CHỈ 12–16 cảnh đinh/tập = 120–160 tín dụng):** Dùng cho mở đầu từng phần có MC + vài cảnh B-roll điểm nhấn.
+  * **`"mode": "ken_burns"` (~85% số cảnh, 0 tín dụng):** Dùng ảnh 2K Nano Banana 3 miễn phí + chuyển cảnh đa dạng (`transition`: `"crossfade"`, `"slide_left"`, `"dip_black"`), thẻ tiêu đề trượt ngang (`"banner"`), thẻ số nổi bật (`"callout"`) và âm thanh chuyển cảnh (`whoosh`/`chime`) tích hợp sẵn trong `render_engine.py`.
+  * **Loại bỏ tuyệt đối dấu ấn Gemini/Veo:** `render_engine.py` mặc định crop overscan `1.07x` để cắt sạch dấu chữ `Veo` / sao 4 cánh ở góc khung hình trước khi gắn huy hiệu `COLAI 's FINANCE`.
     * `zoom_in`, `zoom_out`, `pan_lr`, `pan_rl`
     * `passbook_sweep` (lia từ đồ vật chính sang tiêu đề)
     * `skyline_glide` (lia từ toàn cảnh thành phố xuống tiền cảnh)
